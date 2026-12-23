@@ -1,0 +1,25 @@
+# Build outputs
+build/
+dist/
+*.apk
+*.aab
+*.tar.gz
+*.zip
+
+# Secrets & local signing material (never commit)
+*.keystore
+*.jks
+credentials.json
+*signing*.key
+*.pem
+.env
+.env.*
+
+# Local toolchain copies (install from Android SDK; see fetch-tools.sh)
+tools/
+
+# Logs, scratch, OS noise
+*.log
+*.tmp
+.DS_Store
+__pycache__/
